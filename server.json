@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.cosolo/desk",
+  "title": "Cosolo Desk",
+  "description": "Support desk in your AI assistant: inbox, replies you approve, bug board, sign-up tests and alerts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://desk.cosolo.ai/mcp",
+  "repository": {
+    "url": "https://github.com/Cosolo-ai/cosolo-desk",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://desk.cosolo.ai/mcp"
+    }
+  ]
+}

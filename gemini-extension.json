@@ -1,0 +1,10 @@
+{
+  "name": "cosolo-desk",
+  "version": "1.0.0",
+  "description": "Support desk in your AI assistant: inbox, replies you approve, bug board, sign-up tests and alerts.",
+  "mcpServers": {
+    "cosolo-desk": {
+      "httpUrl": "https://desk.cosolo.ai/mcp"
+    }
+  }
+}
